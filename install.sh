@@ -13,6 +13,10 @@ NODE="$(command -v node)"
 
 copy() { # copy <src> <dst>
   if [[ -e "$2" && $FORCE -eq 0 ]]; then echo "  keep   $2 (exists; use --force to overwrite)"; return; fi
+  if [[ -e "$2" ]]; then
+    local bak="$DEST/backups/install-$(date +%s)/$(basename "$(dirname "$2")")"
+    mkdir -p "$bak"; mv "$2" "$bak/"; echo "  backup $bak/$(basename "$2")"
+  fi
   mkdir -p "$(dirname "$2")"; cp -R "$1" "$2"; echo "  copied $2"
 }
 

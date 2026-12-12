@@ -6,7 +6,7 @@ A portable Claude Code setup: reusable agents, skills, safety hooks, working rul
 
 | Path | What it is |
 |---|---|
-| `agents/engineering-lead-review.md` | Skeptical reviewer with two modes: audit a PRD against the real code and data, or review a PR **and re-run its validation** (do the new tests fail on the old code? what claims are unverified?) before giving a merge verdict. Read-only by design. |
+| `agents/cto.md` | Skeptical reviewer with two modes: audit a PRD against the real code and data, or review a PR **and re-run its validation** (do the new tests fail on the old code? what claims are unverified?) before giving a merge verdict. Read-only by design. |
 | `skills/prd-html-generator/` | Turns a conversation into a shareable single-file HTML PRD. Every engineering claim must cite a verified file path. Themeable via `.claude/prd-theme.css`. |
 | `skills/architecture-audit/` | Phased audit of one or two codebases: discovery, diagrams, gap analysis, target architecture, strangler-fig migration roadmap. |
 | `skills/merging-pr-branches-safely/` | Merge a PR or branch via the git CLI and prove no other branch's work was silently dropped. |
