@@ -1,0 +1,8 @@
+ai-prompt-lab
+embedding-manager
+experiment-tracker
+model-evaluator
+rag-builder
+model-context-protocol
+n8n-workflow
+python-expert
