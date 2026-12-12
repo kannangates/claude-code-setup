@@ -60,3 +60,7 @@ What you can share is the approach:
 ## Credits and licence
 
 Original material is MIT licensed (see `LICENSE`). The hook patterns and plugin list build on [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (Apache-2.0); see `THIRD_PARTY.md`. Third-party skills are credited there and are not included.
+
+## Author
+
+[Kanna Perumal C](https://www.linkedin.com/in/kannaperumal)
