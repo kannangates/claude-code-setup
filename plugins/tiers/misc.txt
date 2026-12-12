@@ -1,0 +1,12 @@
+analytics-reporter
+content-creator
+finance-tracker
+fix-github-issue
+linear-helper
+monorepo-manager
+onboarding-guide
+slack-notifier
+sprint-prioritizer
+technical-sales
+tool-evaluator
+workflow-optimizer
