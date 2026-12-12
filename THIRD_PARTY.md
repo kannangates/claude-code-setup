@@ -7,6 +7,9 @@ https://github.com/rohitg00/awesome-claude-code-toolkit - copyright its authors.
 - `hooks/guardrails.js` (push check): the idea and warnings are adapted from the toolkit's `pre-push-check.js`; rewritten to use stdin and the `permissionDecision: "ask"` output.
 - `plugins/tiers/*.txt` name plugins from that collection. No plugin code is copied into this repo; `install-plugins.sh` installs them from the original repository.
 
+## raphaelsalaja/skills (MIT)
+https://github.com/raphaelsalaja/skills - several review and writing checks (scope accounting, no weakened checks, state and limit invariants, decision write-ups) were informed by its `scope`, `verify`, `invariants`, `stress`, `prose` and `ship` skills. Rewritten here; no files copied.
+
 ## Skills by others
 Authored by others and not redistributed here. Install from the original repositories and check each licence.
 

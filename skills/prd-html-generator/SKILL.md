@@ -55,6 +55,12 @@ Components to build (adapt, do not paste a stylesheet blindly):
 6. **Engineering notes / implementation plan**: Area / verified file path / implication. Each row backed by a real lookup from step 2.
 7. **Decision**: approver and date, only once a decision has actually been made.
 
+## Writing rules
+- For each decision, name at least one option considered and why it lost.
+- Give numbers with both ends (from X to Y) and say how each is known (measured, read in code, assumed).
+- Mark guesses as guesses. No hype words and no invented experience.
+- In the requirements, cover every state a screen can enter: first run, empty, filtered to nothing, loading, failure, stale data.
+
 ## 5. Diagrams
 For multi-step flows or state machines, prefer hand-built inline SVG (boxes, `<marker>` arrowheads, labels in the theme palette) over a diagramming library: it adds almost no weight and works under strict CSPs. Reach for a full diagram runtime only for genuinely complex diagrams the user asks for.
 

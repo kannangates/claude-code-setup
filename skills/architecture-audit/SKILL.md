@@ -40,6 +40,8 @@ C4 context; container diagram per repo; sequence diagrams (delivery order, cross
 ## Phase 3 - Gap and risk analysis
 Table: `Area | Current state | Risk/gap | Severity (H/M/L) | Business impact`. Cover at least: cross-channel data consistency, single source of truth (customer/product/order/inventory), auth fragmentation, observability, scalability, security (secrets, OWASP, PII, payment scope), compliance, developer velocity, omnichannel readiness, vendor lock-in.
 
+Also list the rules the code relies on but never enforces (unique keys, "only one of X", ordering, non-empty values, field limits). For each, cite the line that relies on it and the line that enforces it, or say none does.
+
 ## Phase 4 - Target architecture
 - **Principles**: headless, API-first, event-driven cross-channel sync, one source of truth per domain, a backend-for-frontend per channel.
 - **Stack**: for each layer a primary pick plus one alternative, each justified in 1-2 lines (cost, regional fit, time to market, team skills): commerce engine, POS, web frontend, mobile, identity, search, CMS/DAM, payments, logistics, notifications, analytics pipeline, event bus, observability, cloud region, CI/CD, feature flags.

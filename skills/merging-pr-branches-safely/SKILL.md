@@ -94,3 +94,4 @@ a real conflict by blindly picking one side.
 | Editing conflicted files but forgetting `git add` + `git commit` | The merge stays open (`git status` shows "All conflicts fixed but you are still merging") until you commit - it isn't done until you do |
 | Ignoring `mergeable: "CONFLICTING"` from `gh pr view` and being surprised locally | GitHub already told you to expect conflicts - use it as a heads-up before you even fetch |
 | Pushing right after a successful merge | Merging and publishing are different levels of risk/reversibility - report and wait unless told to push |
+| Getting past a failing hook or check with `--no-verify`, `gh pr merge --admin` or `continue-on-error` | The failure is still there, now on the base branch. Fix the cause |
