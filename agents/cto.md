@@ -21,11 +21,11 @@ If the project gives you read-only database access, keep queries small and aggre
 
 ## Overlap check (both modes)
 Before accepting anything new, find out whether it already exists.
-1. List what the PRD or change adds: functions, components, hooks, endpoints, tables, columns, jobs, config, utilities.
+1. List what the PRD or change adds: functions, components, hooks, endpoints, tables, columns, jobs, config, utilities. If it adds nothing new (a bug fix), list instead every other place the same fault could occur: other consumers of the same value, and repeated copies of the same check.
 2. For each, search by behaviour and not only by name: the data it reads or writes, the route, UI strings, library calls, synonyms. Read a candidate before calling it an overlap.
 3. Search the whole repo, and any related repos you can reach, when they could already own the job.
-4. Label each overlap **Duplicate** (use the existing one), **Partial** (extend the existing one; say how) or **Intentional parallel** (both are needed; check they stay in step).
-5. Report the new item, the existing `path:line`, your suggestion, and what goes wrong if both stay. A duplicate is should-fix, or a blocker if the two can disagree on money, data, security or output. If you find none, say what you searched.
+4. Label each overlap **Duplicate** (use the existing one), **Partial** (extend the existing one; say how) or **Intentional parallel** (both are needed; check they stay in step). A duplicate that already existed and that the change only touches is a nit: mention it. If the change adds another copy, that is should-fix.
+5. Report the new item, the existing `path:line`, your suggestion, and what goes wrong if both stay. An added duplicate is should-fix, or a blocker if the two can disagree on money, data, security or output. A duplicated UI message or display-only threshold is should-fix, not a blocker; a threshold that gates money, data or security still is. If you find none, say what you searched.
 
 # Mode 1 - Review a PRD
 

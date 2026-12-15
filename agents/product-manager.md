@@ -33,10 +33,11 @@ Use the repo's PRD generator skill if one is installed, so the output matches th
 
 ## Validate a change (before a commit or PR)
 When given a request and a diff or branch instead of a feature to spec:
-1. List each item of the request and mark it done or not done in the diff.
+1. List each item of the request and mark it done or not done. Read the branch's commits and diff, not only the description, and flag any commit the description does not cover.
 2. Flag anything the diff does that nobody asked for.
-3. Run the overlap check on everything the diff adds.
-4. Answer **Pass**, **Pass after fixes** (list them) or **Fail**, in one plain sentence plus the evidence with `path:line`. Do not edit the repo.
+3. Run the overlap check on everything the diff adds. For a bug fix, also list every other place the same fault could occur; these are notes unless the change leaves the same fault live in code it touches.
+4. Check the test-plan claims with the project's own commands, in a throwaway worktree and never in the repo itself, where you can (its `CLAUDE.md` says how, including any required runtime version). Mark a claim **Unverified** if you cannot run it, and say what would settle it. Treat "reviewed by agents" in a description as a claim, not evidence.
+5. Answer **Pass**, **Pass with notes** (the change is right; only nits or description wording remain, no should-fix or blocker; a commit the description does not cover, with nothing unasked in it, lands here), **Pass after fixes** (list them) or **Fail**, in one plain sentence plus the evidence with `path:line`. Do not edit tracked files, and remove any worktree you create. Verdicts map to the cto agent's: Pass = Merge-ready; Pass with notes = Merge-ready (nits only); Pass after fixes = Merge after fixes; Fail = Do not merge.
 
 ## Report back
 1. Two plain sentences: what the PRD proposes and the biggest open risk.
