@@ -10,6 +10,9 @@ https://github.com/rohitg00/awesome-claude-code-toolkit - copyright its authors.
 ## raphaelsalaja/skills (MIT)
 https://github.com/raphaelsalaja/skills - several review and writing checks (scope accounting, no weakened checks, state and limit invariants, decision write-ups) were informed by its `scope`, `verify`, `invariants`, `stress`, `prose` and `ship` skills. Rewritten here; no files copied.
 
+## EliaAlberti/ux-audit-skill (MIT)
+https://github.com/EliaAlberti/ux-audit-skill - several `agents/ui-reviewer.md` checks (goal-anchored severity, journey walk, rule citations, dark patterns, strengths, screenshot input) were informed by it. Rewritten here; no files copied.
+
 ## Skills by others
 Authored by others and not redistributed here. Install from the original repositories and check each licence.
 
