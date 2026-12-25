@@ -13,6 +13,9 @@ https://github.com/raphaelsalaja/skills - several review and writing checks (sco
 ## EliaAlberti/ux-audit-skill (MIT)
 https://github.com/EliaAlberti/ux-audit-skill - several `agents/ui-reviewer.md` checks (goal-anchored severity, journey walk, rule citations, dark patterns, strengths, screenshot input) were informed by it. Rewritten here; no files copied.
 
+## Checks informed by other design skills
+Several `agents/ui-reviewer.md` checks were informed by `impeccable`, `accessibility-engineering`, `frontend-ui-engineering`, `frontend-design` (Anthropic) and the `design-review` agent in `ui-ux-pro-max`. Rewritten here; no files copied.
+
 ## Skills by others
 Authored by others and not redistributed here. Install from the original repositories and check each licence.
 
