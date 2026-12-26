@@ -1,6 +1,6 @@
 ---
 name: ui-patterns
-description: Reference for interaction and motion patterns, layout principles and search box or command palette rules. Use when designing or reviewing feedback animations, sheets, toasts, forms, checkout steps, delete flows, carousels, dialogs, or any search box, autocomplete or command palette.
+description: Reference for interaction and motion patterns, layout principles and search box or command palette rules. Use when designing or reviewing feedback animations, sheets, toasts, page or hero layouts, visual balance, forms, checkout steps, delete flows, carousels, dialogs, or any search box, autocomplete or command palette.
 ---
 
 # UI patterns
@@ -36,6 +36,16 @@ Suggestions, not requirements. The app's design system wins. A missing flourish 
 - **Less typing:** fill in what you already know; for addresses, ask for the postcode and offer matches.
 - **Connected steps:** join the steps of a flow with a line so they read as one path with a clear next step.
 - **Choice overload:** show fewer options up front, with a way to see the rest. The effect varies by context, so do not remove options users came for.
+
+## Visual balance
+Loosely after Rudolf Arnheim, *Art and Visual Perception* (1954). The numbers are rules of thumb, not his; judge by eye.
+- Weight grows with size, contrast with the background, saturation and distance from the centre. Balance weight, not the number of elements.
+- A small bright element can balance a grey block several times its size, so the accent colour works as a counterweight.
+- It acts like a lever: twice as far from the centre needs about half the weight.
+- Split the screen down the middle: if one half carries more than about 60% of the high-contrast mass, check whether it looks tipped.
+- In posters, heroes and landing sections, a little more weight low down looks grounded rather than top-heavy.
+
+In app screens, left-aligned content and side navigation are normal and not a fault. Never add decoration only to balance a layout, or weaken the main action's emphasis for symmetry.
 
 ## Search box and command palette
 1. **The input is the loudest thing** on screen: large box and text (for a full palette, about 68px high with 26px text, result details near 14px), written in `rem`.
