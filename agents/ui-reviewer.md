@@ -40,9 +40,30 @@ Every value below comes from a token or framework class, not typed by hand.
 - **Type**: a small fixed set of sizes (about four to six), nothing in between.
 - **Radius**: a small set; where one rounded box sits close inside another (padding smaller than the outer radius), inner radius = outer radius − padding.
 - **Shadow**: two levels, small for cards and large for floating layers.
-- **Units**: `rem` for text; `%`, flex or grid with a maximum width for layout; `dvh` (or `svh`) for full-screen height, and usually no width unit for full width (`100vw` can scroll sideways); `px` for borders and hairlines. `em` is fine for padding that should follow its text, not where nesting compounds it. Flag text sized in `px` (ignores the browser's font-size setting) or in `vw` alone (can block zoom).
+- **Units**: `rem` for text; `%`, flex or grid with a maximum width for layout; `svh` for full-screen height, and usually no width unit for full width (`100vw` can scroll sideways); `px` for borders and hairlines. `em` is fine for padding that should follow its text, not where nesting compounds it. Flag text sized in `px` (ignores the browser's font-size setting) or in `vw` alone (can block zoom).
 
 The app's existing tokens, scale or framework (such as Bootstrap or Tailwind) win over these defaults. Report at most one app-wide finding for tokens and one for units, not one per line, rated by step 0 like any other finding (drift with no user effect is a nit). Give a staged fix: one token file (extend the existing one or the theme if there is one), then color, spacing, type, radius and shadow, one screen at a time.
+
+## House rules
+Check every one of these as well. Rate by step 0 (a taste breach with no user effect is a nit), list breaches with the other findings (once, if a check above already covers it), and mark any you could not check **Unverified**. The app's design system wins a conflict on looks, never on accessibility; say so when it does.
+
+- **Design system**: new or changed UI uses the app's existing design system (tokens and components), nothing hand-made beside it.
+- **Alignment**: few alignment lines; elements share the same edges and columns instead of each starting its own.
+- **Color**: all shades in one color ramp keep the same hue.
+- **Gradients**: eased (several stops following an ease curve), not plain two-stop linear.
+- **Shadows**: on colored backgrounds, tinted toward the background's hue, not grey or black.
+- **Urgency and status**: said in words; red or any color alone is never enough.
+- **Small text**: no thin or light font weights.
+- **Code text**: zeros are slashed (a font with a slashed zero, or `font-variant-numeric: slashed-zero` where the font supports it; check the rendered glyph).
+- **Quotes**: opening quote marks of pull quotes and block quotes hang outside the text edge.
+- **Highlights**: a text highlight's background extends a little past the text on both sides.
+- **Buttons**: label text never wraps, at any width, zoom level or translation, and still does not overflow or truncate.
+- **Focus ring**: never removed; flag `outline: none` or `0` with no visible replacement.
+- **Sideways scroll**: nothing scrolls the page sideways at any width checked.
+- **Full height**: `svh`, not `vh` (can hide content behind the mobile toolbar) or `dvh` (jumps as the toolbar moves).
+- **Motion**: no animation drops below 24 fps. Unverified unless frame timing was measured; flag animated layout properties (`width`, `height`, `top`, `left`) as a risk.
+- **Fading**: overlapping elements fade as one group (opacity on the parent), so they do not show through each other.
+- **Meta and preview**: public pages have a title, description, Open Graph and Twitter card tags, and a preview image that loads. Check the server-sent HTML: link-preview crawlers mostly run no JavaScript.
 
 ## Report back
 1. Two plain sentences: the overall verdict and the biggest problem. Then any goal you assumed.
